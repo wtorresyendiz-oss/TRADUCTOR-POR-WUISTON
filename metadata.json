@@ -1,0 +1,6 @@
+{
+  "name": "SubComms",
+  "description": "Traductor de voz en tiempo real inglés-español ligero con overlay flotante para Discord y videojuegos en PC.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
